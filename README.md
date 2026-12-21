@@ -1,3 +1,4 @@
+<img width="512" height="512" alt="SnipMarketV5-Modrinth-Icon" src="https://github.com/user-attachments/assets/b76842b1-1999-4494-866e-fc7e6ca39ca5" />
 # SnipMarketV5 — Action Sniper DonutSMP
 
 **SnipMarketV5** is an advanced market-sniping tool designed for DonutSMP, built to optimize market monitoring, item acquisition and automated resale.
